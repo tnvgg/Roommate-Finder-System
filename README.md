@@ -47,16 +47,16 @@ A C++ based console application designed to solve the common problem of finding 
 ├── admin_system.cpp        # Admin module (Approvals, Analytics, Graphs)
 ├── user_system.cpp         # User module (Matching, BST Browsing, Requests)
 └── common.h                # Shared utilities, constants, and data models
-
-How to Run
+```
+### How to Run
 Compile the System:
 
-Bash
+### Bash
 g++ user_system.cpp -o user_app
 g++ admin_system.cpp -o admin_app
 Initialize Data Directory: Ensure a folder named data exists in the root directory before running.
 
-Bash
+### Bash
 mkdir data
 Run the Portals:
 
@@ -64,9 +64,9 @@ Run ./user_app to register as a student and find matches.
 
 Run ./admin_app (Credentials: admin / admin123) to approve users and view analytics.
 
-Future Improvements
-Dijkstra’s Algorithm: To find "friends of friends" or connection paths in the compatibility graph.
+### Future Improvements
+* ** Dijkstra’s Algorithm: To find "friends of friends" or connection paths in the compatibility graph. **
 
-GUI Integration: Migrating from CLI to a Qt or Web-based interface.
+* ** GUI Integration: Migrating from CLI to a Qt or Web-based interface. **
 
-Secure Hashing: Implementing SHA-256 for password storage instead of plain text.
+* ** Secure Hashing: Implementing SHA-256 for password storage instead of plain text. **
